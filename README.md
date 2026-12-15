@@ -1,15 +1,22 @@
 # A short explanation of the syntax and modularity of Spraut
 
+# But first... WHY?
+Lately I've been yearning to make certain types of projects in Turbowarp that require a way of running things not initially programmed into the project. 2 examples I have are:
+
+My Dikin web series I am starting. It will be able to have whole video games inside of it. If anyone wants to download a version of the player offline, they wouldn't be able to play anything newer than what they installed, so they'd need a way to download and run new code from the internet.
+
+I have a multiplayer game in my head where people just goof around with each-other and make whatever they want. They need a programming language to be able to make cool stuff.
+
 # Syntax
 This is incredibly simple.
 
-Command name (inputs) {code to be ran under the authority of the command}; <- semicolon not necacerry in all cases but add it anyways.
+Command name (inputs) {code to be ran under the authority of the command}; <- semicolon not necessary in all cases but add it anyway.
 
-This programming language has a stupidly simple syntax. Anything that isn't hardcoded into the language is inside paranthesis or curlies (with the exception of custom functions.)
+This programming language has a stupidly simple syntax. Anything that isn't hard-coded into the language is inside parenthesis or curlies (with the exception of custom functions.)
 
-The command name is always at the beginning of the command. It tells the intrepeter how to handle the following inputs/curlies if applicable.
+The command name is always at the beginning of the command. It tells the interpreter how to handle the following inputs/curlies if applicable.
 
-Inputs are provided in paranthesis and are utilized by specific commands. you can use another command's output as an input by surrounding it with <> and omiting the semicolon. (examples below)
+Inputs are provided in parenthesis and are utilized by specific commands. you can use another command's output as an input by surrounding it with <> and omitting the semicolon. (examples below)
 print (hello); <- regular ahh input
 set var (hello count) to (<var(greetings)>)
 
