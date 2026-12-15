@@ -18,6 +18,13 @@ if (true) {
 print (this is TRUE);
 };
 
+# Modularity
+You'd probably like to use commands not provided by default in Spraut, which I have accounted for.
+
+You can add command packs by downloading their sb3 files and backpacking the script(s) you need. Then in the "Modules" custom block in the interpreter, add your new pack's block and plug in the "Line" "Nested?" and "Pararent Lino" (It is supposed to be parent line, however I tried to make them look distinct because I was having trouble with stuff.)
+
+You can also write your own packs by modifying the template provided!
+
 # Other
 you are allowed to put anything you want between inputs as long as it's not a symbol used internally, like the parenthesis, semicolons, or vertical bars. you can also spread it across as many newlines as you want! you can have a full game in one line. it definitely won't be one command, though.
 COMMENTS ARE NOT YET A THING, THOUGH TEXT WITH NO PROPER COMMAND NAME CAN BE USED AS COMMENTS. JUST BE CAREFUL FOR NOW 
