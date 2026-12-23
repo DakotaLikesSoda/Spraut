@@ -3,7 +3,7 @@
 # But first... WHY?
 Lately I've been yearning to make certain types of projects in Turbowarp that require a way of running things not initially programmed into the project. 2 examples I have are:
 
-My Dikin web series I am starting. It will be able to have whole video games inside of it. If anyone wants to download a version of the player offline, they wouldn't be able to play anything newer than what they installed, so they'd need a way to download and run new code from the internet.
+My Dikin web series I am starting. It will be able to have whole video games inside of it. If anyone wants to download a version of the player locally, they wouldn't be able to play anything newer than what they installed, so they'd need a way to download and run new code from the internet.
 
 I have a multiplayer game in my head where people just goof around with each-other and make whatever they want. They need a programming language to be able to make cool stuff.
 
